@@ -1,5 +1,5 @@
-#ifndef functions.h
-#define functions_h
+#ifndef FUNCTIONS_H
+#define FUNCTIONS_H
 #include "definitions.h"
 
 
@@ -155,7 +155,7 @@ void onWsEvent(AsyncWebSocket* server, AsyncWebSocketClient* client, AwsEventTyp
   if (type == WS_EVT_CONNECT) {
 
     Serial.println("Websocket client connection received");
-    client->text("Hello from ESP32 Server");
+    // Connected; stream begins once samples arrive
 
   } else if (type == WS_EVT_DISCONNECT) {
     Serial.println("Client disconnected");

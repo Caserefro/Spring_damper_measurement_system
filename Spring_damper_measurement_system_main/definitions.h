@@ -1,5 +1,5 @@
-#ifndef definitions.h
-#define definitions_h
+#ifndef DEFINITIONS_H
+#define DEFINITIONS_H
 #include "Credentials.h"
 
 // MPU THINGS --------------------------------------------------------------------------------

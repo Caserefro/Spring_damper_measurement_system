@@ -19,6 +19,8 @@ def receive_data():
     Timestamp = 0  # Initialize Timestamp
     while True:
         Sensor_Readings = ws.recv()
+        if ',' not in Sensor_Readings:
+            continue
         # Process the received data
         # Split the string by commas
         Readings_buffer = Sensor_Readings.split(',')

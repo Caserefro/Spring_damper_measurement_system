@@ -1,2 +1,4 @@
-
-Sping_damper_measurement_system_main/Credentials.h
+Spring_damper_measurement_system_main/Credentials.h
+__pycache__/
+*.pyc
+.venv/
